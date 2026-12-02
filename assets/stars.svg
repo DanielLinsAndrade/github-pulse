@@ -11,8 +11,8 @@
 <text x="58" y="93.0" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">4</text>
 <line x1="70" y1="42.0" x2="770" y2="42.0" stroke="#30363d" stroke-width="1"/>
 <text x="58" y="46.0" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">4</text>
-<polyline points="70.0,136.0 106.8,136.0 143.7,136.0 180.5,136.0 217.4,136.0 254.2,136.0 291.1,136.0 327.9,136.0 364.7,136.0 401.6,136.0 438.4,136.0 475.3,136.0 512.1,136.0 548.9,136.0 585.8,136.0 622.6,136.0 659.5,136.0 696.3,136.0 733.2,136.0 770.0,136.0" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+<polyline points="70.0,136.0 105.0,136.0 140.0,136.0 175.0,136.0 210.0,136.0 245.0,136.0 280.0,136.0 315.0,136.0 350.0,136.0 385.0,136.0 420.0,136.0 455.0,136.0 490.0,136.0 525.0,136.0 560.0,136.0 595.0,136.0 630.0,136.0 665.0,136.0 700.0,136.0 735.0,136.0 770.0,136.0" fill="none" stroke="#3fb950" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
 <circle cx="770.0" cy="136.0" r="4" fill="#56d364"/>
 <text x="70" y="262" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">2026-11-12</text>
-<text x="770" y="262" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">2026-12-01</text>
+<text x="770" y="262" text-anchor="end" fill="#8b949e" font-family="Arial,sans-serif" font-size="12">2026-12-02</text>
 </svg>
