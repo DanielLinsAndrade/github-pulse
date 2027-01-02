@@ -3,7 +3,7 @@
 > Este painel é atualizado automaticamente. Os commits de coleta não representam atividade manual de programação.
 
 **Perfil monitorado:** [DanielLinsAndrade](https://github.com/DanielLinsAndrade)  
-**Última coleta:** 2027-01-01T16:56:05-03:00 (America/Fortaleza)
+**Última coleta:** 2027-01-02T15:28:39-03:00 (America/Fortaleza)
 
 ## Indicadores
 
@@ -36,6 +36,7 @@
 
 | Data | Repositórios | Estrelas | Forks |
 | :-- | --: | --: | --: |
+| 2027-01-02 | 9 | 3 | 0 |
 | 2027-01-01 | 9 | 3 | 0 |
 | 2026-12-31 | 9 | 3 | 0 |
 | 2026-12-30 | 9 | 3 | 0 |
@@ -49,6 +50,5 @@
 | 2026-12-22 | 9 | 3 | 0 |
 | 2026-12-21 | 9 | 3 | 0 |
 | 2026-12-20 | 9 | 3 | 0 |
-| 2026-12-19 | 9 | 3 | 0 |
 
 Dados completos: [`data/history.csv`](data/history.csv) e arquivos JSON diários em [`data/daily`](data/daily).
